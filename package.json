@@ -13,12 +13,22 @@
   "license": "ISC",
   "author": "DrMetr",
   "type": "module",
-  "main": "index.js",
+  "main": "bin/calc-trainer.js",
   "bin": {
     "test-program-please-ignore-nodejs-project-460": "bin/calc-trainer.js",
-    "calc-trainer": "bin/calc-trainer.js"
+    "calc-trainer": "bin/calc-trainer.js",
+    "calc-multiply": "bin/calc-multiply.js",
+    "calc-perimeter": "bin/calc-perimeter.js",
+    "calc-more": "bin/calc-more.js",
+    "calc-minutes": "bin/calc-minutes.js",
+    "calc-half": "bin/calc-half.js"
   },
   "scripts": {
     "test": "npm test"
+  },
+  "dependencies": {
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "readline-sync": "^1.4.10"
   }
 }

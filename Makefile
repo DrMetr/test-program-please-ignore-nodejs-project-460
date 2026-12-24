@@ -7,5 +7,8 @@ publish:
 	npm publish --dry-run
 
 lint:
-	npx eslint .
+	npx oxlint && npx oxfmt --check
+
+lint-fix:
+	npx oxfmt && npx oxlint --fix
 
