@@ -1,0 +1,24 @@
+{
+  "name": "test-program-please-ignore-nodejs-project-460",
+  "version": "1.0.0",
+  "description": "[![hexlet-check](https://github.com/DrMetr/test-program-please-ignore-nodejs-project-460/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/DrMetr/test-program-please-ignore-nodejs-project-460/actions)",
+  "homepage": "https://github.com/DrMetr/test-program-please-ignore-nodejs-project-460#readme",
+  "bugs": {
+    "url": "https://github.com/DrMetr/test-program-please-ignore-nodejs-project-460/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DrMetr/test-program-please-ignore-nodejs-project-460.git"
+  },
+  "license": "ISC",
+  "author": "DrMetr",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "test-program-please-ignore-nodejs-project-460": "bin/calc-trainer.js",
+    "calc-trainer": "bin/calc-trainer.js"
+  },
+  "scripts": {
+    "test": "npm test"
+  }
+}
